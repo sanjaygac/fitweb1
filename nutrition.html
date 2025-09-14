@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutritions</title>
+</head>
+<body>
+    <div class="nutri">
+
+    <p> Hello there lets first know about what is calories.Calories is a form of energy considers it is an fuel for body functioning.The every single action body does like breathing eye closing  every single actions consume the calories. </p>
+    <br>
+    <h4> Where  the calories comes from ?</h4>
+       <p> The calories are comes from our food whatever we eat it contains calories depeneds upon the the calorie count in the food varies </p>
+    <br>
+    <h4> What is maintanace calories and how to find it ?</h4>
+       <p> The amount of calorie your body consumes every day for actions is called maintanance calories.If your daily required calorie but you are eating more than that for a week at the end of the week you actually gained some weight.If  you eat lesser calories than the maintanance calories we will actually loss some weight. <strong> NOTE:</strong> Pateince is the key.</p>
+       <p> The formula to know your maintanance calories your body weight x 2.2 x14. Example for 60kg persons 1848 calories is the maintanance calories.it  is some lesser than this  or little bit higher than this but this the way you can find it </p>
+       <br>
+      <div>
+        <input type="text" id="box1" placeholder="Enter your current weight ">
+        <input type="text" id="box2" value="30.8" readonly> 
+        <button onclick="calculateyourmaintcal()">Calculate</button>
+        <br>
+        <p id="yourmaintanancecalorie">Your maintenance calorie</p>
+      </div>
+      <script>
+        function calculateyourmaintcal() {
+          var box1 = document.getElementById("box1");
+          var box2 = document.getElementById("box2");
+          var yourmaintanancecalorie = document.getElementById("yourmaintanancecalorie");
+          var box1value = Number(box1.value);
+          var box2value = Number(box2.value);
+          var total = box1value * box2value;
+          yourmaintanancecalorie.textContent = "Your maintenance calorie: " + total;
+          alert("your maintanance calorie is"+total);
+        }
+      </script>
+
+
+
+    <h3>What is protein ? how much should i take in a day ?</h3>
+        <p> protien is a nutritions every single body cells contains a small amount.This plays a major role in a muscle building and muscle recovery.The average adults men or women need 0.8-1g of protien per kilogram of weight. Here are some protien rich foods Eggs,Soya chunks,Chicken,Beef,Panneer,Yogurt,Sprouted green grams and Chickpeas,Peanuts </p>
+    <h3> Can i use massgainer for weight gain?</h3>
+    <p> No you don't need a massgainer for weight gain.because massgainer is a waste of money you can easliy add more calories by eating biscuits or eating extra rice or adding two teaspoon of ghee or else you can eating some of your favorite food to add more calories in your diet it will be cost effective so invest on your food.</p>
+    <br>
+    <h3> Is fat burner really do something?</h3>
+    <p> Fat burner can't do nothing when our diet is bad i think you don't need a fat burner for weight loss.you can eat lesser calorie food instead of it like.Popcorn without ghee,black coffee,vegies,fruits,these fruits are containing low calorie and contains some fiber that helps for gut health and avoid imflamation and cost effective than the fat burner.So invest on these food.The best workout for burn calorie is walking you can easily do this why you should need a fat burner. </p>
+    <hr>
+
+      </div> 
+      <style>
+        .nutri{
+           display: flex;
+           flex-direction: column;
+           justify-content:right;
+           padding-left: 10px;
+           padding-top: 5px;
+
+        }
+      </style>
+    </body>
+</html>
